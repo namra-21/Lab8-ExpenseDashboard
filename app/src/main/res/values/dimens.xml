@@ -1,0 +1,24 @@
+<resources>
+    <dimen name="screen_padding">16dp</dimen>
+    <dimen name="card_padding">16dp</dimen>
+    <dimen name="section_spacing">16dp</dimen>
+    <dimen name="item_spacing">8dp</dimen>
+    <dimen name="small_spacing">4dp</dimen>
+    <dimen name="no_spacing">0dp</dimen>
+    <dimen name="bar_height">12dp</dimen>
+    <dimen name="row_icon_size">40dp</dimen>
+    <dimen name="button_icon_size">18dp</dimen>
+    <dimen name="save_button_height">52dp</dimen>
+    <!-- lines the KHR/USD buttons up with the amount box, below its floating label -->
+    <dimen name="currency_top_offset">8dp</dimen>
+    <!-- room below the last row so the FAB never covers it -->
+    <dimen name="list_bottom_padding">88dp</dimen>
+    <!-- lifts the Snackbar above the FAB on the Dashboard -->
+    <dimen name="snackbar_fab_clearance">80dp</dimen>
+    <!-- Lab 6: D10 skeleton and D11 error -->
+    <dimen name="skeleton_total_height">96dp</dimen>
+    <dimen name="skeleton_line_height">12dp</dimen>
+    <dimen name="error_icon_size">56dp</dimen>
+    <!-- Lab 8: the receipt photo on the Detail screen -->
+    <dimen name="receipt_max_height">320dp</dimen>
+</resources>

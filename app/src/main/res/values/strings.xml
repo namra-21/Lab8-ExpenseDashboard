@@ -1,0 +1,115 @@
+<resources>
+    <string name="app_name">Sreypov Expense</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Sreypov Expense Tracker</string>
+    <string name="month_total">This Month\'s Total Spending</string>
+    <string name="spending_by_category">Spending by Category</string>
+    <string name="recent_expenses">Recent Expenses</string>
+    <string name="no_expenses">No expenses yet</string>
+    <string name="no_expenses_in_category">No expenses in this category</string>
+    <string name="filter_all">All</string>
+    <string name="add_expense">Add expense</string>
+    <string name="delete_expense">Delete expense</string>
+    <string name="expense_deleted">Expense deleted</string>
+    <string name="undo">Undo</string>
+
+    <!-- Amounts -->
+    <string name="amount_usd">$%1$.2f</string>
+    <string name="amount_khr">%1$,.0f ៛</string>
+
+    <!-- Categories -->
+    <string name="category_food">Food</string>
+    <string name="category_drink">Drink</string>
+    <string name="category_transport">Transport</string>
+    <string name="category_shopping">Shopping</string>
+    <string name="category_entertainment">Entertainment</string>
+    <string name="category_study">Study</string>
+
+    <!-- Detail -->
+    <string name="detail_title">Expense details</string>
+    <string name="label_amount">Amount</string>
+    <string name="label_currency">Currency</string>
+    <string name="label_category">Category</string>
+    <string name="label_date">Date</string>
+    <string name="label_remark">Remark</string>
+    <string name="no_remark">—</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="delete_dialog_title">Delete this expense?</string>
+    <string name="delete_dialog_text">It will be removed from your list.</string>
+    <string name="cancel">Cancel</string>
+    <string name="back">Back</string>
+    <string name="expense_not_found">Expense not found</string>
+
+    <!-- Form -->
+    <string name="form_add_title">Add expense</string>
+    <string name="form_edit_title">Edit expense</string>
+    <string name="amount_error">Enter an amount more than 0</string>
+    <string name="category_error">Choose a category</string>
+    <string name="choose_date">Choose date</string>
+    <string name="remark_label">Remark (optional)</string>
+    <string name="remark_error">Use 60 characters or fewer</string>
+    <string name="remark_counter">%1$d/%2$d</string>
+    <string name="save">Save</string>
+    <string name="ok">OK</string>
+    <string name="expense_saved">Expense saved</string>
+    <string name="discard_title">Discard changes?</string>
+    <string name="discard_text">Your changes will be lost.</string>
+    <string name="keep_editing">Keep editing</string>
+    <string name="discard">Discard</string>
+    <!-- Lab 6: loading, error, and server failures -->
+    <string name="loading">Loading expenses</string>
+    <string name="error_title">Something went wrong</string>
+    <string name="error_message">Couldn\'t load your expenses. Check your internet connection and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="save_failed">Couldn\'t save. Check your connection and try again.</string>
+    <string name="delete_failed">Couldn\'t delete. The expense is back in your list.</string>
+    <string name="undo_failed">Couldn\'t undo. Check your connection.</string>
+    <!-- Lab 7: offline, settings, budget, export -->
+    <string name="load_failed_offline">Couldn\'t load the latest expenses. Showing the ones saved on this phone.</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_group_display">Display</string>
+    <string name="settings_group_budget">Budget</string>
+    <string name="settings_group_data">Data</string>
+    <string name="setting_default_currency">Default currency</string>
+    <string name="setting_theme">Theme</string>
+    <string name="theme_system">System</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="setting_monthly_budget">Monthly budget</string>
+    <string name="budget_hint">Saved as you type</string>
+    <string name="budget_error">Enter a number, 0 or more</string>
+    <string name="setting_export">Export expenses</string>
+    <string name="setting_export_hint">CSV file: %1$s</string>
+    <string name="export">Export</string>
+    <string name="last_export">Last export: %1$s</string>
+    <string name="last_export_never">never</string>
+    <string name="export_done">Exported %1$d expenses. Copy saved in %2$s</string>
+    <string name="export_failed">Couldn\'t export the expenses. Please try again.</string>
+    <string name="budget_left_title">Budget left this month</string>
+    <string name="budget_over_title">Over budget this month</string>
+    <string name="budget_over_by">Over by %1$s</string>
+    <string name="budget_spent_of">Spent %1$s of %2$s</string>
+    <string name="setting_language">Language</string>
+    <string name="language_system">Phone</string>
+    <!-- Lab 8: notifications, push, share, receipt -->
+    <string name="channel_budget_name">Budget warnings</string>
+    <string name="channel_budget_description">Tells you when this month\'s spending goes over your budget</string>
+    <string name="channel_push_name">Messages</string>
+    <string name="channel_push_description">Messages sent to the app from Firebase</string>
+    <string name="budget_warning_title">Budget Warning!</string>
+    <string name="budget_warning_details">This month: %1$s spent, budget %2$s</string>
+    <string name="open_dashboard">Open Dashboard</string>
+    <string name="notifications_off">Notifications are off. You won\'t get budget warnings.</string>
+    <string name="turn_on">Turn on</string>
+    <string name="share">Share</string>
+    <string name="share_with">Share expense with</string>
+    <string name="receipt_title">Receipt</string>
+    <string name="receipt_photo">Receipt photo</string>
+    <string name="receipt_none">No receipt photo yet</string>
+    <string name="add_receipt">Add receipt photo</string>
+    <string name="change_receipt">Change photo</string>
+    <string name="receipt_saved">Receipt photo saved</string>
+    <string name="receipt_failed">Couldn\'t save the photo</string>
+</resources>

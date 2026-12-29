@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AppCompat theme: needed so the in-app language switch also works on Android 11 and 12. -->
+    <style name="Theme.ExpenseDashboard" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
